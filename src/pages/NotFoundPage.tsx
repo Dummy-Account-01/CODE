@@ -1,7 +1,6 @@
 // src/pages/NotFoundPage.tsx
 
 import { Box, Typography, Button, Container } from "@mui/material";
-import { useNavigate } from "react-router-dom";
 import { keyframes } from "@mui/system";
 import HomeOutlinedIcon from "@mui/icons-material/HomeOutlined";
 
@@ -24,12 +23,11 @@ const gradientFlow = keyframes`
 `;
 
 export default function NotFoundPage() {
-  const navigate = useNavigate();
 
   return (
     <Box
       sx={{
-        minHeight: "100vh",
+        minHeight: "80vh",
         display: "flex",
         alignItems: "center",
         justifyContent: "center",
@@ -125,7 +123,8 @@ export default function NotFoundPage() {
             startIcon={<HomeOutlinedIcon />}
             onClick={() => {
               localStorage.removeItem("header-title");
-              navigate("/");
+              // --- Hard Redirect ---
+              window.location.href = "/";
             }}
             sx={{
               bgcolor: "#19459D",

@@ -37,7 +37,7 @@ export default function AddProductModal({ open, onClose }: AddProductModalProps)
     <Dialog open={open} onClose={handleClose} fullWidth maxWidth="sm">
       {/* Header */}
       <DialogTitle sx={{ m: 0, p: 2, display: "flex", alignItems: "center", justifyContent: "space-between", borderBottom: "1px solid #eee" }}>
-        <Typography variant="subtitle1" fontWeight={600}>Add</Typography>
+        <Typography component="span" variant="subtitle1" fontWeight={600}>Add</Typography>
         <IconButton onClick={handleClose} sx={{ color: "grey.500" }}><CloseIcon fontSize="small" /></IconButton>
       </DialogTitle>
 

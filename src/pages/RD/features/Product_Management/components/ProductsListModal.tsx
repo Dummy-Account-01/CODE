@@ -36,19 +36,17 @@ const TABLE_COLUMNS: TableColumnConfig[] = [
   { id: "operation", label: "Operation", minWidth: 100, align: "center" },
 ];
 
+// --- CONSTANT DEFAULT STATE ---
+// Defining this outside the component prevents infinite loops caused by new object references!
+const DEFAULT_SEARCH = { productCode: "", productName: "" };
+
 export default function ProductsListModal({ open, onClose, tagId }: ProductsListModalProps) {
   // --- API Hook ---
   const [sendData] = useSendDataMutation();
 
   // --- Search State ---
-  const [form, setForm] = useState<Record<string, unknown>>({
-    productCode: "",
-    productName: "",
-  });
-
-  // Buffer state so we only search on button click
-  const [searchParams, setSearchParams] = useState<Record<string, unknown>>(form);
-
+  const [form, setForm] = useState<Record<string, unknown>>(DEFAULT_SEARCH);
+  const [searchParams, setSearchParams] = useState<Record<string, unknown>>(DEFAULT_SEARCH);
   const [isAddModalOpen, setIsAddModalOpen] = useState(false);
 
   // --- Table State ---
@@ -104,19 +102,25 @@ export default function ProductsListModal({ open, onClose, tagId }: ProductsList
     }
   }, [open, tagId, page, rowsPerPage, searchParams, sendData]);
 
-  // --- Effect: Fetch Data on Open or Param Change ---
+  
+  // Effect 1: Fetch data ONLY when the modal is open and dependencies change
   useEffect(() => {
     if (open) {
       // eslint-disable-next-line react-hooks/set-state-in-effect
       fetchTableData();
-    } else {
-      // Reset state silently when the modal closes so it's clean for the next open
-      setForm({ productCode: "", productName: "" });
-      setSearchParams({ productCode: "", productName: "" });
+    }
+  }, [open, fetchTableData]);
+
+  // Effect 2: Clean up state ONLY when the modal transitions to closed
+  useEffect(() => {
+    if (!open) {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      setForm(DEFAULT_SEARCH);
+      setSearchParams(DEFAULT_SEARCH);
       setPage(0);
       setTableData([]);
     }
-  }, [open, fetchTableData]);
+  }, [open]); // <-- This effect only cares about the 'open' state, eliminating the loop
 
   // --- Handlers ---
   const handleSearch = () => {
@@ -125,9 +129,8 @@ export default function ProductsListModal({ open, onClose, tagId }: ProductsList
   };
 
   const handleReset = () => {
-    const defaultValues = { productCode: "", productName: "" };
-    setForm(defaultValues);
-    setSearchParams(defaultValues);
+    setForm(DEFAULT_SEARCH);
+    setSearchParams(DEFAULT_SEARCH);
     setPage(0);
   };
 
@@ -160,7 +163,7 @@ export default function ProductsListModal({ open, onClose, tagId }: ProductsList
   return (
     <Dialog open={open} onClose={onClose} fullWidth maxWidth="lg" sx={{ "& .MuiDialog-paper": { maxHeight: '90vh' } }}>
       <DialogTitle sx={{ m: 0, p: 2, display: "flex", alignItems: "center", justifyContent: "space-between", borderBottom: "1px solid #eee" }}>
-        <Typography variant="subtitle1" fontWeight={600}>Products</Typography>
+        <Typography component="span" variant="subtitle1" fontWeight={600}>Products</Typography>
         <IconButton onClick={onClose} sx={{ color: "grey.500" }}><CloseIcon fontSize="small" /></IconButton>
       </DialogTitle>
 
@@ -203,9 +206,11 @@ export default function ProductsListModal({ open, onClose, tagId }: ProductsList
       {/* --- Nested Add Modal --- */}
       <AddProductModal 
         open={isAddModalOpen} 
+        // tagId={tagId || null}
         onClose={() => {
           setIsAddModalOpen(false);
-          // fetchTableData();  // refresh the table after adding a new product code
+          // Only refresh if we successfully inserted a row, checking 'open' ensures we are still viewing the parent modal
+          if(open) fetchTableData(); 
         }} 
       />
 

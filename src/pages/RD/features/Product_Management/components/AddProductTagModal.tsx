@@ -237,7 +237,7 @@ export default function AddProductTagModal({ open, onClose, mode = "add", initia
     <Dialog open={open} onClose={onClose} fullWidth maxWidth="md">
       {/* Header */}
       <DialogTitle sx={{ m: 0, p: 2, display: "flex", alignItems: "center", justifyContent: "space-between", borderBottom: "1px solid #eee" }}>
-        <Typography variant="subtitle1" fontWeight={600}>
+        <Typography component="span" variant="subtitle1" fontWeight={600}>
           {mode === "edit" ? "Edit" : "Add"}
         </Typography>
         <IconButton onClick={onClose} sx={{ color: "grey.500" }}><CloseIcon fontSize="small" /></IconButton>

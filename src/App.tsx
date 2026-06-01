@@ -213,12 +213,12 @@ export default function App() {
               <Route path="/marketing/onsiteTraining" element={<OnlineTrainingList />}/>
               <Route path="/marketing/OnlineTrainingHq" element={<OnlineTrainingList />}/>
 
+              {/* fallback */}
+              <Route path="*" element={<NotFoundPage />} />
 
             </Route> {/* End of App Layout */}
           </Route>   {/* End of Protected Route */}
 
-        {/* fallback */}
-        <Route path="*" element={<NotFoundPage />} />
       </Routes>
     </Suspense>
   );
