@@ -1,0 +1,166 @@
+[
+  {
+    "id": "product-management",
+    "label": "Product Management",
+    "icon": "icon1",
+    "children": [
+      { "id": "b2b-product-management", "label": "B2B Product Management", "path": "/product/productManage"},
+      { "id": "goods-management", "label": "Goods Management", "path": "/product/goodsManage"},
+      { "id": "price-management", "label": "Price Management", "path": "/product/priceManage"},
+      { "id": "fullbox-management", "label": "Fullbox Management", "path": "/product/miniBuyNum"},
+      { "id": "set-category", "label": "Set Category", "path": "/product/addCategory"},
+      { "id": "product-tags", "label": "Product Tags", "path": "/product/productTags"},
+      { "id": "product-category", "label": "Product Category", "path": "/product/productCategory"},
+      { "id": "other-product-management", "label": "Other Product Management", "path": "/product/otherproductmanagement"},
+      { "id": "product-group", "label": "Product Group", "path": "/prodct/productGroup"}
+    ]
+  },
+  {
+    "id": "customer-management",
+    "label": "Customer Management",
+    "icon": "icon2",
+    "children": [
+      { "id": "role-management", "label": "Role Management", "path": "/userManage/RoleManagement"},
+      { "id": "customer-login-record", "label": "Customer Login Record", "path": "/userManage/customerLoginRecord"},
+      { "id": "customer-management-list", "label": "Customer Management", "path": "/userManage/companyAndUser"},
+      { "id": "delete-account", "label": "Delete Account", "path": "/userManage/deleteAccount"},
+      { "id": "customer-management-opt", "label": "Customer Management OPT", "path": "/userManage/customerManagementOPT"}
+    ]
+  },
+  {
+    "id": "order-management",
+    "label": "Order Management",
+    "icon": "icon3",
+    "children": [
+      { "id": "order-list", "label": "Order Management", "path": "/order/orderManagement"},
+      { "id": "invoice-management", "label": "Invoice Management", "path": "/order/invoicemanage"},
+      { "id": "order-report", "label": "Order Report", "path": "/order/orderreport"},
+      { "id": "warranty-order-management", "label": "Warranty Order Management", "path": "/order/warrantyOrderManage"},
+      { "id": "financial-management", "label": "Financial Management", "path": "/order/financial"},
+      { "id": "credit-memo-order", "label": "Credit Memo Order", "path": "/order/creditMemoOrder"}
+    ]
+  },
+  {
+    "id": "sap-data-synchronization",
+    "label": "SAP Data Synchronization",
+    "icon": "icon4",
+    "children": [
+      { "id": "sync-data-from-sap", "label": "Sync Data from SAP", "path": "/sapInfo/interfaceList"},
+      { "id": "sync-record", "label": "Sync Record", "path": "/sapInfo/sapSyncRecord"}
+    ]
+  },
+  {
+    "id": "promotion-management",
+    "label": "Promotion Management",
+    "icon": "icon5",
+    "children": [
+      { "id": "promotion-list", "label": "Promotion Management", "path": "/promotion/promotionManage"}
+    ]
+  },
+  {
+    "id": "general-management",
+    "label": "General Management",
+    "icon": "icon6",
+    "children": [
+      { "id": "sell-in-adjustment", "label": "Sell-in Adjustment", "path": "/baseData/sellinAdjustment"},
+      { "id": "policy-management", "label": "Policy Management", "path": "/baseData/legalPolicy"},
+      { "id": "notice-management", "label": "Notice Management", "path": "/baseData/notice"},
+      { "id": "help-center", "label": "Help Center", "path": "/baseData/helpCenter"},
+      { "id": "local-email-templates", "label": "Local Email Templates", "path": "/baseData/emailManage"},
+      { "id": "province-management", "label": "Province Management", "path": "/baseData/provinceManage"},
+      { "id": "window-management", "label": "Window Management", "path": "/baseData/shopwindowManage"},
+      { "id": "homepage-management", "label": "Homepage Management", "path": "/baseData/homepageManagement"},
+      { "id": "message-records", "label": "Message Records", "path": "/baseData/messageRecord"}
+    ]
+  },
+  {
+    "id": "report",
+    "label": "Report",
+    "icon": "icon7",
+    "children": [
+      { "id": "tod-achievement-report", "label": "TOD Achievement Report", "path": "/reportManage/todPerformance"},
+      { "id": "product-scheme-report", "label": "Product Scheme Report", "path": "/reportManage/promotionAnyone"},
+      { "id": "sell-in-amount", "label": "Sell-in Amount", "path": "/reportManage/sellinAmount"}
+    ]
+  },
+  {
+    "id": "system-administration",
+    "label": "System Administration",
+    "icon": "icon8",
+    "children": [
+      { "id": "region", "label": "Region", "path": "/systemManage/regionManage"},
+      { "id": "portal-menu", "label": "Portal Menu", "path": "/systemManage/ResourceManagement"},
+      { "id": "system-configuration", "label": "System Configuration", "path": "/systemManage/baseConfig/subscribePushConfig"},
+      { "id": "system-roles", "label": "System Roles", "path": "/systemManage/rolelist"},
+      { "id": "system-administrators", "label": "System Administrators", "path": "/systemManage/adminlist"},
+      { "id": "sale-organize-management", "label": "Sale Organize Management", "path": "/systemManage/salesOrganization"},
+      { "id": "system-menu", "label": "System Menu", "path": "/systemManage/systemMenu"},
+      { "id": "app-version", "label": "App Version", "path": "/systemManage/appVersion"},
+      { "id": "month-report", "label": "Month Report", "path": "/systemManage/monthReport"},
+      { "id": "bank-list", "label": "Bank List", "path": "/systemManage/bankManagement"},
+      { "id": "city-management", "label": "City Management", "path": "/systemManage/systemCity"},
+      { "id": "export-record", "label": "Export Record", "path": "/systemManage/exportRecord"}
+    ]
+  },
+  {
+    "id": "marketing-management",
+    "label": "Marketing Management",
+    "icon": "icon9",
+    "children": [
+      { "id": "online-training-list", "label": "Online Training List", "path": "/marketing/onlineTraining"},
+      { "id": "onsite-training-list", "label": "Onsite Training List", "path": "/marketing/onsiteTraining"},
+      { "id": "online-training-hq", "label": "Online Training HQ", "path": "/marketing/OnlineTrainingHq"}
+    ]
+  },
+  {
+    "id": "dashboard",
+    "label": "Dashboard",
+    "icon": "icon7",
+    "children": [
+      { "id": "product-line", "label": "Product Line", "path": "/dashboardManage/productLine"},
+      { "id": "typical-product", "label": "Typical Product", "path": "/dashboardManage/keyProduct"}
+    ]
+  },
+  {
+    "id": "dashboard-management",
+    "label": "Dashboard Management",
+    "icon": "icon9",
+    "children": [
+      { "id": "dashboard-manage-list", "label": "Dashboard Management", "path": "/dashboard/productline"}
+    ]
+  },
+  {
+    "id": "scheme-disbursement",
+    "label": "Scheme Disbursement",
+    "icon": "icon5",
+    "children": [
+      { "id": "reward-balance", "label": "Reward Balance", "path": "/schemeDisbursement/startManage"},
+      { "id": "reward-disbursement", "label": "Reward Disbursement", "path": "/schemeDisbursement/starDisbursement"},
+      { "id": "discount-pool-management", "label": "Discount Pool Management", "path": "/schemeDisbursement/walletmanage"},
+      { "id": "discount-pool-refund", "label": "Discount Pool Refund", "path": "/schemeDisbursement/refundManage"},
+      { "id": "special-approval", "label": "Special Approval", "path": "/schemeDisbursement/approvalList"},
+      { "id": "foc-delivery", "label": "FOC Delivery", "path": "/srd/iframe?url=/ultra/focDelivery"}
+    ]
+  },
+  {
+    "id": "scheme-management",
+    "label": "Scheme Management",
+    "icon": "icon5",
+    "children": [
+      { "id": "tod-management", "label": "TOD Management", "path": "/schemeManagement/tod"},
+      { "id": "highest-management", "label": "Highest Management", "path": "/schemeManagement/highest"},
+      { "id": "special-scheme", "label": "Special Scheme", "path": "/schemeManagement/special"},
+      { "id": "lucky-draw", "label": "Lucky Draw", "path": "/schemeManagement/luckyDraw"},
+      { "id": "scheme-application", "label": "Scheme Application", "path": "/schemeManagement/schemeApply"},
+      { "id": "scheme-management-list", "label": "Scheme Management", "path": "/iframe?url=/ultra/schemeManagement"}
+    ]
+  },
+  {
+    "id": "marketing-resources",
+    "label": "Marketing Resources",
+    "icon": "icon5",
+    "children": [
+      { "id": "video-resources", "label": "Video Resources", "path": "/marketingResources/videoResources"}
+    ]
+  }
+]

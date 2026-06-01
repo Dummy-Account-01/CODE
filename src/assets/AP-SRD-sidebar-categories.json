@@ -1,0 +1,172 @@
+[
+  {
+    "id": "verification-management",
+    "label": "Verification Management",
+    "icon": "icon10",
+    "children": [
+      { "id": "register-management", "label": "Register Management", "path": "/verification-management/register-management" },
+      { "id": "change-email", "label": "Change Email", "path": "/verification-management/change-email" },
+      { "id": "company-modification", "label": "Company Modification", "path": "/verification-management/company-modification" },
+      { "id": "user-pan-verification", "label": "User PAN Verification", "path": "/verification-management/user-pan-verification" },
+      { "id": "store-authentication", "label": "Store Authentication", "path": "/verification-management/store-authentication" }
+    ]
+  },
+  {
+    "id": "customer-management",
+    "label": "Customer Management",
+    "icon": "icon2",
+    "children": [
+      { "id": "srd-rd-management", "label": "SRD-RD Management", "path": "/customer-management/srd-rd-management" },
+      { "id": "company-management", "label": "Company Management", "path": "/customer-management/company-management" },
+      { "id": "user-management", "label": "User Management", "path": "/customer-management/user-management" }
+    ]
+  },
+  {
+    "id": "price-management",
+    "label": "Price Management",
+    "icon": "icon11",
+    "children": [
+      { "id": "price-management-item", "label": "Price Management", "path": "/price-management/price-management-item" }
+    ]
+  },
+  {
+    "id": "order-management",
+    "label": "Order Management",
+    "icon": "icon3",
+    "children": [
+      { "id": "order-management-item", "label": "Order Management", "path": "/order-management/order-management-item" },
+      { "id": "return-order-management", "label": "Return Order Management", "path": "/order-management/return-order-management" }
+    ]
+  },
+  {
+    "id": "stock-management",
+    "label": "Stock Management",
+    "icon": "icon12",
+    "children": [
+      { "id": "rd-stock-management", "label": "RD Stock Management", "path": "/stock-management/rd-stock-management" },
+      { "id": "rd-stock-in-out-list", "label": "RD Stock In/Out List", "path": "/stock-management/rd-stock-in-out-list" }
+    ]
+  },
+  {
+    "id": "system-management",
+    "label": "System Management",
+    "icon": "icon8",
+    "children": [
+      { "id": "banner-management", "label": "Banner Management", "path": "/system-management/banner-management" },
+      { "id": "general-configuration", "label": "General Configuration", "path": "/system-management/general-configuration" },
+      { "id": "help-center", "label": "Help Center", "path": "/system-management/help-center" },
+      { "id": "notice-manage", "label": "Notice Manage", "path": "/system-management/notice-manage" },
+      { "id": "message-management", "label": "Message Management", "path": "/system-management/message-management" },
+      { "id": "category-management", "label": "Category Management", "path": "/system-management/category-management" },
+      { "id": "scan-error-management", "label": "Scan Error Management", "path": "/system-management/scan-error-management" },
+      { "id": "notification-management", "label": "Notification Management", "path": "/system-management/notification-management" }
+    ]
+  },
+  {
+    "id": "reward-management",
+    "label": "Reward Management",
+    "icon": "icon13",
+    "children": [
+      { "id": "reward-target", "label": "Reward Target", "path": "/reward-management/reward-target" },
+      { "id": "reward-achievement", "label": "Reward Achievement", "path": "/reward-management/reward-achievement" }
+    ]
+  },
+  {
+    "id": "activities-management",
+    "label": "Activities Management",
+    "icon": "icon13",
+    "children": [
+      { "id": "activities-management-item", "label": "Activities Management", "path": "/activities-management/activities-management-item" },
+      { "id": "pro-disco-management", "label": "Pro Disco Management", "path": "/activities-management/pro-disco-management" },
+      { "id": "disbursement-management", "label": "Disbursement Management", "path": "/activities-management/disbursement-management" },
+      { "id": "disbursement-history", "label": "Disbursement History", "path": "/activities-management/disbursement-history" }
+    ]
+  },
+  {
+    "id": "content-management",
+    "label": "Content Management",
+    "icon": "icon9",
+    "children": [
+      { "id": "hik-news-bu", "label": "Hik News-BU", "path": "/content-management/hik-news-bu" },
+      { "id": "solution-bu", "label": "Solution-BU", "path": "/content-management/solution-bu" },
+      { "id": "swipe-manage-bu", "label": "swipeManageBU", "path": "/content-management/swipe-manage-bu" },
+      { "id": "video-bu", "label": "Video-BU", "path": "/content-management/video-bu" },
+      { "id": "pro-landing-page", "label": "Pro Landing Page", "path": "/content-management/pro-landing-page" }
+    ]
+  },
+  {
+    "id": "explore-management",
+    "label": "Explore Management",
+    "icon": "icon14",
+    "children": [
+      { "id": "posts-management", "label": "Posts Management", "path": "/explore-management/posts-management" },
+      { "id": "explore-category-management", "label": "Category Management", "path": "/explore-management/category-management" },
+      { "id": "words-filtering", "label": "Words Filtering", "path": "/explore-management/words-filtering" },
+      { "id": "explore-user-management", "label": "User Management", "path": "/explore-management/user-management" }
+    ]
+  },
+  {
+    "id": "live-management",
+    "label": "Live Management",
+    "icon": "icon15",
+    "children": [
+      { "id": "live-meeting-management", "label": "Live Meeting Management", "path": "/live-management/live-meeting-management" },
+      { "id": "post-live-management", "label": "Post Live Management", "path": "/live-management/post-live-management" },
+      { "id": "equipment-management", "label": "Equipment Management", "path": "/live-management/equipment-management" },
+      { "id": "trainer-management", "label": "Trainer Management", "path": "/live-management/trainer-management" },
+      { "id": "enterprise-certification", "label": "Enterprise Certification", "path": "/live-management/enterprise-certification" }
+    ]
+  },
+  {
+    "id": "coordinator-management",
+    "label": "Coordinator Management",
+    "icon": "icon2",
+    "children": [
+      { "id": "coordinator-management-item", "label": "Coordinator Management", "path": "/coordinator-management/coordinator-management-item" }
+    ]
+  },
+  {
+    "id": "point-management",
+    "label": "Point Management",
+    "icon": "icon12",
+    "children": [
+      { "id": "point-management-item", "label": "Point Management", "path": "/point-management/point-management-item" },
+      { "id": "point-task-management", "label": "Point Task Management", "path": "/point-management/point-task-management" },
+      { "id": "invitation-management", "label": "Invitation Management", "path": "/point-management/invitation-management" },
+      { "id": "point-adjustment", "label": "Point Adjustment", "path": "/point-management/point-adjustment" }
+    ]
+  },
+  {
+    "id": "gift-management",
+    "label": "Gift Management",
+    "icon": "icon12",
+    "children": [
+      { "id": "gift-management-item", "label": "Gift Management", "path": "/gift-management/gift-management-item" },
+      { "id": "gift-delivery-management", "label": "Gift Delivery Management", "path": "/gift-management/gift-delivery-management" }
+    ]
+  },
+  {
+    "id": "question-management",
+    "label": "Question Management",
+    "icon": "icon12",
+    "children": [
+      { "id": "question-management-item", "label": "Question Management", "path": "/question-management/question-management-item" }
+    ]
+  },
+  {
+    "id": "report",
+    "label": "Report",
+    "icon": "icon12",
+    "children": [
+      { "id": "flash-sale-report", "label": "Flash Sale Report", "path": "/report/flash-sale-report" }
+    ]
+  },
+  {
+    "id": "event-management",
+    "label": "Event Management",
+    "icon": "icon12",
+    "children": [
+      { "id": "event-management-item", "label": "Event Management", "path": "/event-management/event-management-item" }
+    ]
+  }
+]
